@@ -1,0 +1,63 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light palette tokens from Blank_Home.html
+val LightPrimary = Color(0xFFC2410C)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightPrimaryContainer = Color(0xFFC2410C)
+val LightOnPrimaryContainer = Color(0xFFFFFFFF)
+val LightSecondary = Color(0xFF64748B)
+val LightOnSecondary = Color(0xFFFFFFFF)
+val LightSecondaryContainer = Color(0xFFE2E8F0)
+val LightOnSecondaryContainer = Color(0xFF0F172A)
+val LightError = Color(0xFFDC2626)
+val LightOnError = Color(0xFFFFFFFF)
+val LightBackground = Color(0xFFF8FAFC)
+val LightOnBackground = Color(0xFF0F172A)
+val LightSurface = Color(0xFFF8FAFC)
+val LightSurfaceContainerLowest = Color(0xFFFFFFFF)
+val LightSurfaceContainerLow = Color(0xFFF1F5F9)
+val LightSurfaceContainer = Color(0xFFE2E8F0)
+val LightSurfaceContainerHigh = Color(0xFFCBD5E1)
+val LightOnSurface = Color(0xFF0F172A)
+val LightOnSurfaceVariant = Color(0xFF475569)
+val LightOutline = Color(0xFF64748B)
+val LightOutlineVariant = Color(0xFFCBD5E1)
+
+// Dark palette tokens from Blank_Home.html
+val DarkPrimary = Color(0xFFFB923C)
+val DarkOnPrimary = Color(0xFF1A0A02)
+val DarkPrimaryContainer = Color(0xFFC2410C)
+val DarkOnPrimaryContainer = Color(0xFFFFFFFF)
+val DarkSecondary = Color(0xFF94A3B8)
+val DarkOnSecondary = Color(0xFF0F172A)
+val DarkSecondaryContainer = Color(0xFF1E293B)
+val DarkOnSecondaryContainer = Color(0xFFE2E8F0)
+val DarkError = Color(0xFFFCA5A5)
+val DarkOnError = Color(0xFF450A0A)
+val DarkBackground = Color(0xFF0E1014)
+val DarkOnBackground = Color(0xFFF8FAFC)
+val DarkSurface = Color(0xFF0E1014)
+val DarkSurfaceContainerLowest = Color(0xFF090B0E)
+val DarkSurfaceContainerLow = Color(0xFF15181E)
+val DarkSurfaceContainer = Color(0xFF1B1F27)
+val DarkSurfaceContainerHigh = Color(0xFF232832)
+val DarkOnSurface = Color(0xFFF8FAFC)
+val DarkOnSurfaceVariant = Color(0xFF94A3B8)
+val DarkOutline = Color(0xFF64748B)
+val DarkOutlineVariant = Color(0xFF2A303C)
+
+// Glassmorphic & overlay tokens
+val GlassWhiteTint = Color(0xFFFFFFFF)
+val GlassBlackScrim = Color(0xFF000000)
+
+// Brand icon colors for shortcuts & Lens/Gemini vectors
+val GoogleBlue = Color(0xFF4285F4)
+val GoogleRed = Color(0xFFEA4335)
+val GoogleYellow = Color(0xFFFBBC05)
+val GoogleGreen = Color(0xFF34A853)
+val YouTubeRed = Color(0xFFFF0000)
+val GeminiStart = Color(0xFF4285F4)
+val GeminiMid = Color(0xFF9B72CB)
+val GeminiEnd = Color(0xFFD96570)

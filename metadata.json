@@ -1,0 +1,6 @@
+{
+  "name": "Blank Slate",
+  "description": "Minimalist frosted-glass dark browser home and web viewer with instant search engine switching, live suggestions, and quick shortcuts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
